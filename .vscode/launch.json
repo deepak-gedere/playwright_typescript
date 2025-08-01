@@ -1,0 +1,31 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch Playwright Tests",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/node_modules/@playwright/test/cli.js",
+      "args": [
+        "test",
+        // You can add arguments here, e.g., to run a specific test file:
+        // "${workspaceFolder}/tests/my-test.spec.ts",
+        // Or to run in headed mode:
+        // "--headed",
+        // Or to run with a specific project:
+        // "--project=chromium"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "outputCapture": "std",
+      "skipFiles": [
+        "<node_internals>/**",
+        "**/node_modules/**"
+      ],
+      "env": {
+        "PWDEBUG": "1" // Optional: Set PWDEBUG to automatically open Inspector when debugging
+      }
+    }
+  ]
+}
